@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquiteto da Transformação™ · Luana</title>
+<meta name="description" content="Seu ano de 2026 no Protocolo RNF™: fases, conquistas e próximos passos.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Protocolo RNF™">
+<meta property="og:title" content="Arquiteto da Transformação™ · Luana">
+<meta property="og:description" content="Seu ano de 2026 no Protocolo RNF™: fases, conquistas e próximos passos.">
+<meta property="og:url" content="https://marinabuck2.github.io/rnf-luana-7k3p/">
+<meta property="og:image" content="https://marinabuck2.github.io/rnf-luana-7k3p/capa.jpg">
+<meta property="og:image:secure_url" content="https://marinabuck2.github.io/rnf-luana-7k3p/capa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://marinabuck2.github.io/rnf-luana-7k3p/capa.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c1b19'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='700' fill='%23c8b5f6' text-anchor='middle'%3ERNF%3C/text%3E%3C/svg%3E">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root { --font-anthropic-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; --font-anthropic-serif: Georgia, serif; }
+html, body { margin: 0; background: #eadfcd; }
+#dash-root { padding: 16px; max-width: 1400px; margin: 0 auto; box-sizing: border-box; }
+#dash-root *, #dash-root *::before, #dash-root *::after { box-sizing: border-box; }
+.dash-skeleton { min-height: 1em; }
+@media (max-width: 780px) { #dash-root { padding: 0; } html, body { background: #f4ecdd; } }
+</style>
+<script>
+(function(){
+  const RAW = {"boletim": "tipo\tordem\tarea\ttitulo\tdetalhe\nconquista\t1\tRNF\tObjetivos do RNF atingidos\tVocê me contou no nosso fechamento, em setembro\nconquista\t2\tMuay Thai\tGraduação\tEra uma meta sua, e você chegou lá em dezembro\nconquista\t3\tCorrida\t8 a 10 minutos sem parar\tDe quem dizia que odiava correr\nconquista\t5\tConstância\tTreino mantido fora da rotina\tEm viagem e em semana de evento\nconquista\t6\tYoga\tAula presencial na rotina\tE você sente a diferença do core na prática\nproximo\t2\tFérias\t2 treinos e 2 corridas por semana\tO treino de férias já está no app\nproximo\t3\tApp\tMarcar todo treino\tIniciar e finalizar cada sessão, para eu acompanhar a sua evolução\nproximo\t5\tCorrida\tChegar aos 5 km\tNo seu ritmo, aumentando aos poucos\nproximo\t6\tRotina\tVoltar por volta de 10/01\tCom um treino novo, quando as férias acabarem\n", "chamadas": "data\ttipo\tsemana\tstatus\tpauta\n2026-01-08\tPrimeiro contato\t\tRealizada\tSeus objetivos · Início do seu ano no RNF\n2026-01-20\tOnboarding e testes de movimento\t\tRealizada\tPrancha de 1min06 · Suas primeiras metas da semana\n2026-06-25\tAcompanhamento\t\tRealizada\t3 treinos, 2 Muay Thai e 1 yoga na semana\n2026-09-14\tReavaliação e fechamento do RNF\t\tRealizada\tObjetivos atingidos · Elevação pélvica com até 70 kg\n2026-12-15\tAcompanhamento\t\tRealizada\tGraduação no Muay Thai · Semana de descanso · Plano das férias\n2027-01-10\tVolta das férias\t\tPrevista\tNovo treino da rotina · Suas fotos novas · Corrida\n", "fases": "fase\tnome\tsemana_inicio\tsemana_fim\tdata_inicio\tdata_fim\tobjetivo\tstatus\n1\tAlívio\t\t\t2026-01-20\t2026-04-21\tOrganizar a casa: postura, mobilidade e estabilidade\tConcluída\n2\tConsolidação\t\t\t2026-04-22\t2026-06-28\tConsolidar a técnica e ganhar massa muscular\tConcluída\n3\tPerformance\t\t\t2026-06-29\t2026-09-14\tCorpo mais atlético: força, agilidade e técnica consolidada para seguir com autonomia\tConcluída\n4\tAthletic Lab\t\t\t2026-10-07\t\tSeguir evoluindo em força e condicionamento, junto com o Muay Thai, a yoga e a corrida\tEm andamento\n", "metas": "indicador\tmeta\tunidade\tdefinida_em\tnota\nagua\t2.5\tL/dia\t2026-01-20\tSubir de 2 para 2,5 L por dia\npassos\t5000\tpassos/dia\t2026-01-20\tSubir a média dos dias em casa\ncorrida\t5\tkm\t2026-12-15\tChegar aos 5 km\n", "metricas": "indicador\tdata\tvalor\tunidade\ttipo\tnota\natividades\t2026-12-26\t4\tpor semana\tconfirmado\tMédia do ano somando treino, Muay Thai e yoga\nagua\t2026-01-20\t2\tL/dia\trelato\tSeu ponto de partida\npassos\t2026-01-20\t3000\tpassos/dia\tmedido\tMédia de uma semana de janeiro\nprancha\t2026-01-20\t1min06\t\tmedido\tPrancha nos testes do início\nelevacao\t2026-09-14\t70\tkg\trelato\tElevação pélvica\nterra\t2026-09-14\t40\tkg\trelato\tLevantamento terra\ncorrida\t2026-12-15\t8 a 10\tmin\trelato\tCorrida sem parar\ncorrida_km\t2026-12-15\t3 a 5\tkm\trelato\tCerca de 40 minutos, na sua estimativa\n", "prescricao": "fase\tbloco\tdata_inicio\tdata_fim\ttreinos_semana\tcorridas_semana\torigem\n4\tFérias\t2026-12-18\t2027-01-10\t2\t2\tCombinado na call de 15/12: 2 treinos de corpo todo e 2 corridas por semana\n", "treinos": "periodo\tordem\ttreinos_registrados\tnota\njan\t1\t0\tDias com treino registrado no app\nfev\t2\t11\tDias com treino registrado no app\nmar\t3\t12\tDias com treino registrado no app\nabr\t4\t8\tDias com treino registrado no app\nmai\t5\t5\tDias com treino registrado no app\njun\t6\t7\tDias com treino registrado no app\njul\t7\t5\tDias com treino registrado no app\nago\t8\t1\tDias com treino registrado no app\nset\t9\t4\tDias com treino registrado no app\nout\t10\t6\tDias com treino registrado no app\nnov\t11\t3\tDias com treino registrado no app\ndez\t12\t4\tDias com treino registrado no app até 26/12\n"};
+  const sources = {}; Object.entries(RAW).forEach(([k, txt]) => { const rows = d3.tsvParse(txt); sources[k] = rows; });
+  const calcs = {}, cache = {}; const draws = []; const onDatas = [];
+  window.dash = {
+    colors: ['#b39cf2', '#ff9a76', '#8fb3f0', '#8fd1a1', '#f0c95e'],
+    data(id) {
+      if (sources[id]) return {status: 'ok', data: sources[id], columns: sources[id].columns};
+      if (calcs[id]) { if (!(id in cache)) { const c = calcs[id]; cache[id] = c.fn(...c.inputs.map((i) => dash.data(i).data)); } return {status: 'ok', data: cache[id]}; }
+      return {status: 'missing', data: []};
+    },
+    calc(id, def) { calcs[id] = def; },
+    loader() {},
+    onData(fn) { onDatas.push(fn); },
+    draw(name, fn) {
+      if (!fn) { run(name); return; }
+      draws.push([name, typeof fn === 'function' ? fn : (el) => { const m = fn.mount ? fn.mount(el) : null; if (fn.update) fn.update(el, m); }]);
+    },
+    refresh() {}, params() { return {}; }, setParams() {}, resetParams() {},
+    setLink(id) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
+  };
+  const visible = (el) => !el.closest('[hidden]');
+  function run(only) {
+    draws.forEach(([name, fn]) => {
+      if (only && name !== only) return;
+      document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
+        if (!visible(el)) return;
+        try { fn(el); } catch (e) { console.error(name, e); }
+        el.classList.remove('dash-skeleton');
+      });
+    });
+  }
+  window.__runDraws = () => { onDatas.forEach((f) => f()); run(); };
+  window.addEventListener('DOMContentLoaded', () => {
+    window.__runDraws();
+    new MutationObserver(() => window.__runDraws()).observe(document.body, {attributes: true, attributeFilter: ['hidden'], subtree: true});
+    let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(window.__runDraws, 150); });
+  });
+})();
+</script>
+</head>
+<body>
+<div id="dash-root">
+<style>
+#dash-root { --dash-gutter: 0; }
+.rnf { --bg1: #f8f2e7; --bg2: #f0e2cb; --ink: #1c1b19; --muted: #6f675b; --line: rgba(28,27,25,.09);
+  --card: rgba(255,255,255,.66); --card-solid: #fffdf8;
+  --lilac: #c8b5f6; --salmon: #ffaa8c; --blue: #a8c5f5; --mint: #bfe5c8; --butter: #f5da8e;
+  --lilac-t: #ece4fd; --salmon-t: #ffe4da; --blue-t: #e2ecfd; --mint-t: #e1f4e5; --butter-t: #fbf0cf; --gray-t: #efe9df;
+  font-family: var(--font-anthropic-sans); color: var(--ink);
+  background: radial-gradient(120% 90% at 100% 0%, #fbf6ec 0%, rgba(251,246,236,0) 60%), linear-gradient(160deg, var(--bg1), var(--bg2));
+  border-radius: 28px; padding: 14px; display: grid; grid-template-columns: 228px minmax(0, 1fr); gap: 16px; min-height: 640px; }
+@media (max-width: 780px) {
+  .rnf { grid-template-columns: minmax(0, 1fr); padding: 10px; border-radius: 20px; }
+  .rnf-side { position: static !important; }
+  .rnf-nav { flex-direction: row !important; overflow-x: auto; padding-bottom: 4px; }
+  .rnf-nav button { white-space: nowrap; }
+  .rnf-side-fases { display: none; }
+}
+
+.rnf-tab[hidden], .rnf-pose[hidden] { display: none !important; }
+/* Barra lateral */
+.rnf-side { background: rgba(255,255,255,.72); border-radius: 22px; padding: 20px 16px; align-self: start; position: sticky; top: 12px; display: flex; flex-direction: column; gap: 18px; }
+.rnf-brand { font-size: 20px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
+.rnf-brand small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); letter-spacing: 0; margin-top: 2px; }
+.rnf-client { display: flex; gap: 10px; align-items: center; }
+.rnf-avatar { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex: none; border: 3px solid var(--lilac); background: var(--lilac); }
+.rnf-ini { display: grid; place-items: center; font-size: 18px; font-weight: 600; letter-spacing: .02em; }
+.rnf-client .rnf-since { display: block; }
+.rnf-client b { display: block; font-size: 14px; font-weight: 600; }
+.rnf-client span { font-size: 12px; color: var(--muted); }
+.rnf-side h4 { font-size: 13px; font-weight: 600; margin: 0 0 6px; }
+.rnf-nav { display: flex; flex-direction: column; gap: 2px; }
+.rnf-nav button { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; color: var(--ink); background: transparent; border: 0; font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.rnf-nav button:hover { background: rgba(28,27,25,.06); }
+.rnf-nav button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.rnf-nav button.on { background: var(--ink); color: #fff; }
+.rnf-nav svg { width: 16px; height: 16px; flex: none; }
+.rnf-phase-list { display: flex; flex-direction: column; gap: 8px; }
+.rnf-phase-item { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.rnf-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.rnf-phase-item small { margin-left: auto; color: var(--muted); font-size: 11px; }
+
+/* Principal */
+.rnf-main { display: flex; flex-direction: column; gap: 18px; min-width: 0; padding: 6px 4px 8px; }
+.rnf-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.rnf-top h1 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
+.rnf-top p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.rnf-top p b { color: var(--ink); font-weight: 600; }
+.rnf-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rnf-pillbtn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.55); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.rnf-pillbtn svg { width: 14px; height: 14px; }
+.rnf-pillbtn.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.rnf-pillbtn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.rnf-tab { display: flex; flex-direction: column; gap: 14px; }
+.rnf-tab-head h2 { font-size: 18px; font-weight: 600; margin: 0; }
+.rnf-tab-head p { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+
+/* KPIs */
+.rnf-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.rnf-kpi { border-radius: 20px; padding: 16px; min-height: 132px; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+.rnf-kpi.lilac { background: var(--lilac); } .rnf-kpi.salmon { background: var(--salmon); } .rnf-kpi.blue { background: var(--blue); } .rnf-kpi.mint { background: var(--mint); } .rnf-kpi.butter { background: var(--butter); }
+.rnf-kpi-head { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 500; }
+.rnf-ico { width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; flex: none; }
+.rnf-ico svg { width: 16px; height: 16px; }
+.rnf-kpi-val { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.rnf-kpi-val .big { font-size: 34px; font-weight: 500; letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1; }
+.rnf-kpi-val .unit { font-size: 16px; font-weight: 500; }
+.rnf-kpi-val .note { font-size: 12px; color: rgba(28,27,25,.72); }
+
+/* Cards */
+.rnf-card { background: var(--card); border-radius: 20px; padding: 16px; min-width: 0; }
+.rnf-card h3 { font-size: 14px; font-weight: 600; margin: 0 0 4px; }
+.rnf-cap { font-size: 12px; color: var(--muted); margin: 0 0 10px; }
+.rnf-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; }
+.rnf-split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 12px; }
+@media (max-width: 900px) { .rnf-split { grid-template-columns: minmax(0, 1fr); } }
+
+/* Card escuro "agora" */
+.rnf-now { background: var(--ink); color: #fff; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.rnf-now .eyebrow { font-size: 12px; color: rgba(255,255,255,.65); margin: 0; }
+.rnf-now .title { font-size: 26px; font-weight: 500; letter-spacing: -.01em; margin: 0; }
+.rnf-now .goal { font-size: 14px; line-height: 1.5; margin: 0; color: rgba(255,255,255,.9); }
+.rnf-now .row { display: flex; gap: 10px; flex-wrap: wrap; }
+.rnf-now .chip { background: rgba(255,255,255,.12); border-radius: 14px; padding: 10px 12px; min-width: 120px; flex: 1; }
+.rnf-now .chip small { display: block; font-size: 11px; color: rgba(255,255,255,.65); margin-bottom: 2px; }
+.rnf-now .chip b { font-size: 20px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.rnf-now .chip b.rnf-chip-txt { font-size: 15px; line-height: 1.3; }
+.rnf-now .next { border-top: 1px solid rgba(255,255,255,.15); padding-top: 12px; font-size: 13px; color: rgba(255,255,255,.8); }
+.rnf-now .next b { color: #fff; font-weight: 600; }
+
+/* Tags e quadro */
+.rnf-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.rnf-tag { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 500; white-space: nowrap; }
+.rnf-tag.lilac { background: var(--lilac-t); color: #5a3fb0; } .rnf-tag.salmon { background: var(--salmon-t); color: #a4421f; }
+.rnf-tag.blue { background: var(--blue-t); color: #2f5aa8; } .rnf-tag.mint { background: var(--mint-t); color: #2c7a44; }
+.rnf-tag.butter { background: var(--butter-t); color: #8a6512; } .rnf-tag.gray { background: var(--gray-t); color: var(--muted); }
+.rnf-date { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.7); font-size: 12px; }
+.rnf-date svg { width: 13px; height: 13px; }
+.rnf-board { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; align-items: start; }
+.rnf-col-head { font-size: 14px; font-weight: 500; margin: 0 0 8px 4px; }
+.rnf-col { display: flex; flex-direction: column; gap: 10px; min-height: 40px; }
+.rnf-item { background: var(--card-solid); border-radius: 18px; padding: 14px; box-shadow: 0 1px 2px rgba(28,27,25,.05); min-width: 0; }
+.rnf-item h5 { font-size: 15px; font-weight: 600; margin: 0 0 6px; }
+.rnf-item p { font-size: 12.5px; line-height: 1.45; margin: 0 0 10px; color: #3c3832; }
+.rnf-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 4px; font-size: 12px; color: var(--muted); }
+
+/* Gráficos */
+.rnf-chart { position: relative; min-height: 200px; }
+.rnf-chart.tall { min-height: 260px; }
+.rnf-timeline { position: relative; min-height: 80px; }
+.rnf-chart svg, .rnf-timeline svg, .rnf-ring svg { display: block; width: 100%; }
+.rnf-chart text, .rnf-timeline text { font-size: 11px; fill: var(--muted); font-family: var(--font-anthropic-sans); }
+.rnf-tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(28,27,25,.12); border-radius: 12px; padding: 6px 10px; font-size: 12px; max-width: 220px; z-index: 2; color: var(--ink); }
+.rnf-tip span { display: block; color: var(--muted); }
+.rnf-bignum { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 12px; }
+.rnf-bignum b { font-size: 32px; font-weight: 500; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.rnf-bignum span { font-size: 13px; color: var(--muted); }
+
+/* Anéis de metas */
+.rnf-rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.rnf-ringcard { background: var(--card-solid); border-radius: 18px; padding: 14px; text-align: center; }
+.rnf-ringcard h5 { font-size: 13px; font-weight: 600; margin: 0 0 8px; }
+.rnf-ring-wrap { position: relative; width: 112px; height: 112px; margin: 0 auto; }
+.rnf-ring { width: 112px; height: 112px; }
+.rnf-ring-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.rnf-ring-center b { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.rnf-ring-center small { font-size: 11px; color: var(--muted); }
+.rnf-ringcard p { font-size: 11.5px; color: var(--muted); margin: 8px 0 0; }
+.rnf-missing { display: flex; gap: 10px; flex-wrap: wrap; }
+.rnf-missing div { flex: 1; min-width: 180px; border: 1.5px dashed rgba(28,27,25,.2); border-radius: 16px; padding: 12px 14px; font-size: 13px; }
+.rnf-missing small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+.rnf-metacard b { display: block; font-size: 30px; font-weight: 500; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.rnf-metacard p { color: var(--ink); margin-top: 4px; }
+.rnf-metacard.lilac { background: var(--lilac-t); } .rnf-metacard.blue { background: var(--blue-t); } .rnf-metacard.mint { background: var(--mint-t); }
+
+.rnf-obsfase { background: var(--butter); border-radius: 20px; padding: 16px 18px; }
+.rnf-obsfase b { display: block; font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.rnf-obsfase p { margin: 0; font-size: 13px; line-height: 1.5; }
+
+/* Sintomas: matriz */
+.rnf-counts { display: flex; gap: 10px; flex-wrap: wrap; }
+.rnf-count { border-radius: 16px; padding: 12px 16px; min-width: 130px; }
+.rnf-count b { display: block; font-size: 28px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.rnf-count span { font-size: 12px; }
+.rnf-count.mint { background: var(--mint); } .rnf-count.butter { background: var(--butter); } .rnf-count.salmon { background: var(--salmon); }
+.rnf-matrix { display: flex; flex-direction: column; gap: 8px; }
+.rnf-mrow { display: grid; grid-template-columns: minmax(130px, 1fr) minmax(0, 1.2fr) 18px minmax(0, 1.2fr) auto; gap: 10px; align-items: center; background: var(--card-solid); border-radius: 14px; padding: 10px 12px; font-size: 12.5px; }
+.rnf-mrow .asp { font-weight: 600; font-size: 13px; }
+.rnf-mrow .from { background: var(--salmon-t); border-radius: 10px; padding: 6px 8px; }
+.rnf-mrow .to { border-radius: 10px; padding: 6px 8px; }
+.rnf-mrow .arrow { color: var(--muted); text-align: center; }
+.rnf-mhead { display: grid; grid-template-columns: minmax(130px, 1fr) minmax(0, 1.2fr) 18px minmax(0, 1.2fr) auto; gap: 10px; padding: 0 12px; font-size: 11.5px; color: var(--muted); }
+@media (max-width: 640px) { .rnf-mrow, .rnf-mhead { grid-template-columns: minmax(0, 1fr); } .rnf-mrow .arrow, .rnf-mhead { display: none; } }
+
+/* Chamadas: linha do tempo vertical */
+.rnf-vline { position: relative; display: flex; flex-direction: column; gap: 12px; padding-left: 26px; }
+.rnf-vline::before { content: ""; position: absolute; left: 8px; top: 8px; bottom: 8px; width: 2px; background: rgba(28,27,25,.12); border-radius: 2px; }
+.rnf-call { position: relative; background: var(--card-solid); border-radius: 16px; padding: 12px 14px; display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; }
+.rnf-call::before { content: ""; position: absolute; left: -23px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: var(--dotc, var(--lilac)); border: 2px solid var(--bg1); }
+.rnf-call .d { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
+.rnf-call .d small { display: block; font-size: 11px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+.rnf-call .m { font-size: 12px; color: var(--muted); text-align: right; white-space: nowrap; }
+.rnf-call .m b { display: block; font-size: 16px; color: var(--ink); font-weight: 600; }
+
+.rnf-call.plan { background: rgba(255,255,255,.4); border: 1.5px dashed rgba(28,27,25,.25); }
+.rnf-call.plan::before { background: #fff; border: 2px solid var(--ink); }
+.rnf-pauta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.rnf-pauta span { font-size: 12px; background: var(--card-solid); border-radius: 10px; padding: 4px 9px; }
+/* Checklist */
+.rnf-todo { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px; }
+.rnf-todo li { display: flex; gap: 10px; align-items: flex-start; background: var(--card-solid); border-radius: 14px; padding: 12px; font-size: 13px; }
+.rnf-todo li::before { content: ""; width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid var(--muted); flex: none; margin-top: 2px; }
+.rnf-todo li span { display: block; font-size: 12px; color: var(--muted); }
+.rnf-err { font-size: 12px; color: var(--muted); padding: 8px 4px; }
+
+
+/* Aderência e boletim */
+.rnf-row2 { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); gap: 12px; align-items: start; }
+@media (max-width: 980px) { .rnf-row2 { grid-template-columns: minmax(0, 1fr); } }
+.rnf-adh-body { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+.rnf-ring-wrap.big, .rnf-ring-wrap.big .rnf-ring { width: 132px; height: 132px; }
+.rnf-ring-wrap.big .rnf-ring-center b { font-size: 28px; }
+.rnf-adh-list { margin: 0; display: grid; gap: 8px; flex: 1; min-width: 150px; }
+.rnf-adh-list div { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; font-size: 13px; }
+.rnf-adh-list dt { color: var(--muted); }
+.rnf-adh-list dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rnf-plan { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; }
+.rnf-plan-row { display: flex; align-items: center; gap: 8px; font-size: 12.5px; background: var(--card-solid); border-radius: 12px; padding: 8px 10px; }
+.rnf-plan-row .n { margin-left: auto; font-weight: 600; white-space: nowrap; }
+.rnf-motiv { margin: 12px 0 0; font-size: 12.5px; background: var(--butter-t); border-radius: 12px; padding: 10px 12px; }
+.rnf-bol { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.rnf-bol h4 { font-size: 13px; font-weight: 600; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
+.rnf-bol h4::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--butter); }
+.rnf-bol h4.ok::before { background: var(--mint); }
+.rnf-bol-list { display: flex; flex-direction: column; gap: 8px; }
+.rnf-bol-item { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; background: var(--card-solid); border-radius: 14px; padding: 10px 12px; }
+.rnf-bol-item .rnf-bol-mark { margin: 0; color: var(--ink); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; line-height: 1; font-size: 13px; font-weight: 600; }
+.rnf-bol-item .rnf-bol-mark.ok { background: var(--mint); } .rnf-bol-item .rnf-bol-mark.next { background: var(--butter); }
+.rnf-bol-item b { display: block; font-size: 13px; font-weight: 600; }
+.rnf-bol-item span { display: block; font-size: 12px; color: #4a453d; margin-top: 2px; }
+.rnf-bol-item small { font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+/* Feedback postural */
+.rnf-obs h4 { font-size: 13px; font-weight: 600; margin: 16px 0 8px; }
+.rnf-fb { display: flex; flex-direction: column; gap: 6px; }
+.rnf-fb-item { font-size: 12.5px; line-height: 1.45; background: var(--card-solid); border-radius: 12px; padding: 9px 11px; display: grid; grid-template-columns: 22px 1fr; gap: 8px; }
+.rnf-fb-item i { font-style: normal; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 600; background: var(--lilac-t); color: #5a3fb0; }
+.rnf-fb.cmd .rnf-fb-item i { background: var(--ink); color: #fff; }
+.rnf-note { font-size: 11.5px; color: var(--muted); margin: 0; }
+
+
+/* Próximos passos */
+.rnf-hero { background: var(--ink); color: #fff; border-radius: 22px; padding: 22px; }
+.rnf-hero .eyebrow, .rnf-remind .eyebrow { font-size: 12px; margin: 0 0 4px; opacity: .7; }
+.rnf-hero .title { font-size: 24px; font-weight: 500; letter-spacing: -.01em; margin: 0 0 8px; }
+.rnf-hero .sub { font-size: 13.5px; margin: 0; color: rgba(255,255,255,.85); }
+.rnf-hero .sub b { color: #fff; }
+.rnf-goalcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.rnf-goalcard { border-radius: 22px; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.rnf-goalcard.lilac { background: var(--lilac); } .rnf-goalcard.blue { background: var(--blue); } .rnf-goalcard.mint { background: var(--mint); }
+.rnf-goal-big { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.rnf-goal-big b { font-size: 44px; font-weight: 500; letter-spacing: -.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.rnf-goal-big span { font-size: 13px; }
+.rnf-goal-big b span { font-size: inherit; }
+#metas-atuais .rnf-rings { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+#metas-atuais .rnf-ringcard { padding: 14px 8px; }
+#grafico-treinos .rnf-chart { min-height: 120px; }
+.rnf-goal-sum { margin: 0; font-size: 13px; background: rgba(255,255,255,.55); border-radius: 12px; padding: 8px 10px; }
+.rnf-tips { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.rnf-tips li { font-size: 12.5px; display: flex; gap: 8px; align-items: flex-start; }
+.rnf-tips li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); margin-top: 6px; flex: none; }
+.rnf-weeks { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.rnf-week { background: var(--card-solid); border-radius: 14px; padding: 10px 12px; }
+.rnf-week.now { outline: 2px solid var(--ink); }
+.rnf-week b { display: block; font-size: 13px; font-weight: 600; }
+.rnf-week small { display: block; font-size: 11.5px; color: var(--muted); margin-bottom: 8px; }
+.rnf-week .dots { display: flex; gap: 6px; }
+.rnf-week .dots span { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--lilac); }
+.rnf-week.now .dots span { border-color: var(--ink); }
+.rnf-remind { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start; background: var(--salmon); border-radius: 22px; padding: 18px; }
+.rnf-remind-ico { width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; }
+.rnf-remind-ico svg { width: 20px; height: 20px; }
+.rnf-remind .title { font-size: 18px; font-weight: 600; margin: 0 0 6px; }
+.rnf-remind .sub { font-size: 13px; margin: 0; line-height: 1.5; }
+
+
+/* Sono */
+.rnf-coupon { margin-top: 12px; border: 1.5px dashed rgba(28,27,25,.3); border-radius: 14px; padding: 10px 12px; background: var(--butter-t); }
+.rnf-coupon span { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.rnf-coupon b { display: block; font-size: 20px; font-weight: 600; letter-spacing: .08em; margin: 2px 0; user-select: all; }
+.rnf-coupon small { font-size: 12px; color: #4a453d; }
+.rnf-sleep { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 12px; }
+@media (max-width: 900px) { .rnf-sleep { grid-template-columns: minmax(0, 1fr); } }
+.rnf-sleep-main { background: #2b2a4a; color: #fff; border-radius: 22px; padding: 20px; }
+.rnf-sleep-main .eyebrow { font-size: 12px; margin: 0 0 4px; opacity: .7; }
+.rnf-sleep-main .title { font-size: 22px; font-weight: 500; margin: 0 0 8px; }
+.rnf-sleep-main .sub { font-size: 13.5px; line-height: 1.55; margin: 0 0 16px; color: rgba(255,255,255,.88); }
+.rnf-steps { display: flex; flex-direction: column; gap: 10px; }
+.rnf-step { display: grid; grid-template-columns: 54px 1fr; gap: 12px; align-items: start; background: rgba(255,255,255,.08); border-radius: 14px; padding: 10px 12px; }
+.rnf-step .d { font-size: 12px; color: rgba(255,255,255,.7); padding-top: 2px; }
+.rnf-step b { display: block; font-size: 13.5px; font-weight: 600; }
+.rnf-step span { display: block; font-size: 12.5px; color: rgba(255,255,255,.8); margin-top: 2px; }
+.rnf-step.last { background: var(--lilac); color: var(--ink); }
+.rnf-step.last .d, .rnf-step.last span { color: rgba(28,27,25,.75); }
+.rnf-sleep-side { display: flex; flex-direction: column; gap: 12px; }
+.rnf-keep { background: var(--card); border-radius: 20px; padding: 16px; }
+.rnf-keep h4 { font-size: 14px; font-weight: 600; margin: 0 0 10px; }
+.rnf-keep-list { display: flex; flex-direction: column; gap: 6px; }
+.rnf-keep-list span { background: var(--card-solid); border-radius: 12px; padding: 9px 11px; font-size: 13px; }
+.rnf-app { background: var(--card-solid); border-radius: 20px; padding: 16px; border: 1px solid var(--line); }
+.rnf-app-head { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.rnf-app-ico { width: 40px; height: 40px; border-radius: 12px; background: var(--ink); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 18px; }
+.rnf-app-head b { display: block; font-size: 15px; }
+.rnf-app-head small { font-size: 12px; color: var(--muted); }
+.rnf-app p { font-size: 12.5px; line-height: 1.5; margin: 0 0 12px; color: #3c3832; }
+.rnf-app-btn { display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; font-size: 13px; font-weight: 500; }
+.rnf-app-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+
+/* Jornada 2027 */
+.rnf-j27-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+.rnf-j27-head > div:first-child { max-width: 520px; }
+.rnf-j27-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.rnf-j27-chip { border-radius: 999px; padding: 7px 14px; font-size: 12.5px; }
+.rnf-j27-chip.lilac { background: var(--lilac); } .rnf-j27-chip.mint { background: var(--mint); }
+.rnf-j27-chip b { font-weight: 700; }
+.rnf-j27-legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 6px; }
+.rnf-j27-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.rnf-j27-legend i { display: inline-block; }
+.rnf-j27-legend .ln { width: 18px; height: 3px; background: var(--ink); border-radius: 2px; }
+.rnf-j27-legend .dm { width: 9px; height: 9px; background: #ff9a76; transform: rotate(45deg); }
+.rnf-j27-legend .today { width: 2px; height: 12px; background: #ff9a76; }
+
+
+/* Celular */
+.rnf > *, .rnf-main > *, .rnf-tab > * { min-width: 0; }
+@media (max-width: 780px) {
+  .rnf { grid-template-columns: minmax(0, 1fr) !important; gap: 12px; padding: 12px 10px 16px; border-radius: 0; min-height: 0; }
+  .rnf-side { display: contents; }
+  .rnf-brand { order: 0; margin: 4px 4px 0; font-size: 17px; }
+  .rnf-client { order: 1; margin: 0 4px; }
+  .rnf-avatar { width: 46px; height: 46px; }
+  .rnf-nav { order: 2; position: sticky; top: 0; z-index: 20; flex-direction: row !important; flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin: 0 -10px; padding: 8px 10px; background: rgba(246,238,224,.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); scrollbar-width: none; }
+  .rnf-nav::-webkit-scrollbar { display: none; }
+  .rnf-nav button { flex: none; white-space: nowrap; border: 1px solid var(--line); background: rgba(255,255,255,.7); border-radius: 999px; padding: 8px 12px; }
+  .rnf-nav button.on { background: var(--ink); border-color: var(--ink); }
+  .rnf-side-fases { display: none; }
+  .rnf-main { order: 3; padding: 0; gap: 14px; }
+  .rnf-top h1 { font-size: 21px; }
+  .rnf-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .rnf-kpi { min-height: 108px; padding: 12px; border-radius: 18px; }
+  .rnf-kpi-head { font-size: 12.5px; gap: 8px; }
+  .rnf-ico { width: 28px; height: 28px; } .rnf-ico svg { width: 14px; height: 14px; }
+  .rnf-kpi-val { margin-top: 10px; } .rnf-kpi-val .big { font-size: 28px; }
+  .rnf-card, .rnf-obs, .rnf-keep, .rnf-app { padding: 14px; border-radius: 18px; }
+  .rnf-now, .rnf-hero, .rnf-sleep-main, .rnf-remind, .rnf-goalcard { padding: 16px; border-radius: 18px; }
+  .rnf-now .title, .rnf-hero .title { font-size: 20px; }
+  .rnf-sleep-main .title { font-size: 19px; }
+  .rnf-goal-big b { font-size: 36px; }
+  .rnf-adh-body { justify-content: center; }
+  .rnf-bol { grid-template-columns: minmax(0, 1fr); }
+  .rnf-j27-chips { width: 100%; }
+  .rnf-call { grid-template-columns: auto minmax(0, 1fr); }
+  .rnf-pose { gap: 10px; }
+  .rnf-ba { grid-template-columns: minmax(0, 1fr); }
+  .rnf-ba i { display: none; }
+  .rnf-tab-head h2 { font-size: 17px; }
+  .rnf-kpis > .rnf-kpi:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .rnf-mrow .rnf-tag { justify-self: start; }
+  .rnf-counts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .rnf-count { min-width: 0; padding: 10px 12px; }
+  .rnf-count b { font-size: 24px; }
+  .rnf-count span { font-size: 11px; }
+}
+
+@media print {
+  .rnf-side { display: none; }
+  .rnf { grid-template-columns: minmax(0, 1fr); }
+  .rnf-tab { break-before: page; }
+}
+
+/* Fechamento do ano */
+.rnf-client div > span { display: block; } .rnf-client div > span span { display: inline; }
+.rnf-metacard.butter { background: var(--butter-t); }
+.rnf-metacard b { font-size: 28px; }
+.rnf-txt { font-size: 13px; line-height: 1.55; margin: 0 0 8px; color: #3c3832; }
+.rnf-board2 { grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); }
+.rnf-col3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); align-items: start; }
+@media (max-width: 1000px) { .rnf-board2 { grid-template-columns: minmax(0, 1fr); } }
+.rnf-j27-legend .bar { width: 12px; height: 12px; border-radius: 4px; background: #b39cf2; }
+.rnf-j27-legend .dm { background: var(--ink); }
+.rnf-j27-legend .dot { width: 13px; height: 13px; border-radius: 50%; background: var(--lilac); } .rnf-j27-legend .dot.c { background: var(--blue); }
+.rnf-week .dots span { border: 0; background: var(--lilac); } .rnf-week .dots span.c { background: var(--blue); }
+.rnf-plan-row b { font-weight: 600; }
+.rnf-app-ico svg { width: 18px; height: 18px; }
+.rnf-app p { margin: 0 0 6px; }
+.rnf-call { align-items: start; } .rnf-call .rnf-tag { white-space: normal; }
+.rnf-pauta span { background: var(--gray-t); }
+.rnf-client .rnf-avatar.rnf-ini { display: grid; font-size: 20px; color: var(--ink); }
+</style>
+
+<div class="rnf">
+  <aside class="rnf-side" id="lateral">
+    <p class="rnf-brand">Protocolo RNF™<small>Acompanhe sua evolução no RNF</small></p>
+    <div class="rnf-client">
+      <span class="rnf-avatar rnf-ini" aria-hidden="true">L</span>
+      <div><b>Luana</b><span>Treinos desde <span data-draw="cell" data-f="ddmmaa" data-source="fases" data-field="data_inicio" data-where="fase=1">—</span></span></div>
+    </div>
+    <nav class="rnf-nav" role="tablist" aria-label="Seções do painel">
+      <button type="button" role="tab" class="on" aria-selected="true" data-tab="visao"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Visão geral</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="proximos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Próximos passos</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="jornada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg>Jornada</button>
+      
+      <button type="button" role="tab" aria-selected="false" data-tab="habitos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg>Treino e hábitos</button>
+      
+      <button type="button" role="tab" aria-selected="false" data-tab="chamadas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>Nossas chamadas</button>
+    </nav>
+    <div class="rnf-side-fases">
+      <h4>Seu ano</h4>
+      <div class="rnf-phase-list" data-draw="side-fases" data-source="fases"></div>
+    </div>
+  </aside>
+
+  <main class="rnf-main">
+    <header class="rnf-top" id="topo">
+      <div>
+        <h1>Arquiteto da Transformação™</h1>
+        <p>Seu ano de 2026 no RNF, do primeiro treino ao Athletic Lab</p>
+      </div>
+      <span class="rnf-pillbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Fechamento de 2026</span>
+    </header>
+
+    <!-- VISÃO GERAL -->
+    <section class="rnf-tab" id="visao" role="tabpanel">
+      <div class="rnf-kpis" id="indicadores">
+        <div class="rnf-kpi lilac" id="kpi-fases" data-embeddable>
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Fases do RNF</div>
+          <div class="rnf-kpi-val"><span class="big" data-draw="tot" data-source="totais" data-field="fases_concluidas" data-row="0">—</span><span class="note">concluídas</span></div>
+        </div>
+        <div class="rnf-kpi salmon" id="kpi-treinos" data-embeddable>
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></span>Treinos no app</div>
+          <div class="rnf-kpi-val"><span class="big" data-draw="tot" data-source="totais" data-field="treinos_registrados" data-row="0">—</span><span class="note">registrados</span></div>
+        </div>
+        <div class="rnf-kpi blue" id="kpi-atividades" data-embeddable>
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Sua semana</div>
+          <div class="rnf-kpi-val"><span class="big" data-draw="cell" data-source="metricas" data-field="valor" data-where="indicador=atividades">—</span><span class="note">atividades, em média</span></div>
+        </div>
+        <div class="rnf-kpi butter" id="kpi-corrida" data-embeddable>
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span>Corrida sem parar</div>
+          <div class="rnf-kpi-val"><span class="big" data-draw="cell" data-f="txt" data-source="metricas" data-field="valor" data-where="indicador=corrida">—</span><span class="unit">min</span></div>
+        </div>
+        
+      </div>
+
+        <div class="rnf-now" id="agora" data-embeddable>
+          <p class="eyebrow">Onde você está agora</p>
+          <p class="title">RNF concluído, Athletic Lab em andamento</p>
+          <p class="goal">Seu 2026 foi um ano de muitas vitórias. Você fechou as três fases, graduou no Muay Thai e descobriu que gosta de correr. Tenho muito orgulho do que você construiu.</p>
+          <div class="row">
+            <div class="chip"><small>RNF</small><b class="rnf-chip-txt"><span data-draw="cell" data-f="ddmm" data-source="fases" data-field="data_inicio" data-where="fase=1">—</span> a <span data-draw="cell" data-f="ddmm" data-source="fases" data-field="data_fim" data-where="fase=3">—</span></b></div>
+            <div class="chip"><small>Athletic Lab</small><b class="rnf-chip-txt">Desde <span data-draw="cell" data-f="ddmm" data-source="fases" data-field="data_inicio" data-where="fase=4">—</span></b></div>
+          </div>
+          <div class="next">Agora: <b>treino de férias</b> · de volta à rotina por volta de <span data-draw="cell" data-f="ddmm" data-source="prescricao" data-field="data_fim" data-where="bloco=Férias">—</span></div>
+        </div>
+      <div class="rnf-card" id="seu-2026" data-embeddable>
+        <h3>Seu 2026, mês a mês</h3>
+        <p class="rnf-cap">Dias com treino registrado no app em cada mês, com as fases e as nossas chamadas. Passe o dedo ou o mouse pelos meses.</p>
+        <div class="rnf-chart tall dash-skeleton" data-draw="chart-ano" data-source="treinos fases chamadas"></div>
+        <div class="rnf-j27-legend"><span><i class="bar"></i>Treinos no app</span><span><i class="dm"></i>Nossas chamadas</span></div>
+        <p class="rnf-motiv">Aqui aparecem só os treinos que você iniciou e finalizou no app. Você treinou mais do que isso: somando treino, Muay Thai e yoga, foram cerca de <span data-draw="cell" data-source="metricas" data-field="valor" data-where="indicador=atividades">—</span> atividades por semana. Marque cada sessão, porque é assim que eu acompanho a sua evolução e ajusto as cargas.</p>
+      </div>
+
+        <div class="rnf-card" id="boletim" data-embeddable>
+          <h3>Seu boletim</h3>
+          <p class="rnf-cap">O que você conquistou em 2026 e o que vem agora</p>
+          <div class="rnf-bol">
+            <div><h4 class="ok">Conquistas</h4><div class="rnf-bol-list" data-draw="bol" data-t="conquista" data-source="boletim"></div></div>
+            <div><h4>Próximos passos</h4><div class="rnf-bol-list" data-draw="bol" data-t="proximo" data-source="boletim"></div></div>
+          </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS PASSOS -->
+    <section class="rnf-tab" id="proximos" role="tabpanel" hidden>
+      <div class="rnf-hero" id="plano-hero">
+        <p class="eyebrow">Seu plano de férias</p>
+        <p class="title">Luana, até <span data-draw="cell" data-f="ddmm" data-source="prescricao" data-field="data_fim" data-where="bloco=Férias">—</span> são três compromissos e um lembrete</p>
+        <p class="sub">O objetivo é descansar sem parar de se mexer. Quando as férias acabarem, eu monto o seu treino novo para a rotina normal.</p>
+      </div>
+      <div class="rnf-goalcards">
+        <article class="rnf-goalcard lilac" id="meta-treino" data-embeddable>
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></span>Treino</div>
+          <div class="rnf-goal-big"><b data-draw="cell" data-source="prescricao" data-field="treinos_semana" data-where="bloco=Férias">—</b><span>por semana</span></div>
+          <p class="rnf-goal-sum">Corpo todo, com o material que você tiver aí</p>
+          <ul class="rnf-tips">
+            <li>Inicie e finalize cada treino no app, para ele contar aqui</li>
+            <li>Leve o tapetinho para a praia</li>
+            <li>Mantenha o exercício do tornozelo antes de treinar</li>
+          </ul>
+        </article>
+        <article class="rnf-goalcard blue" id="meta-corrida" data-embeddable>
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span>Corrida</div>
+          <div class="rnf-goal-big"><b data-draw="cell" data-source="prescricao" data-field="corridas_semana" data-where="bloco=Férias">—</b><span>por semana</span></div>
+          <p class="rnf-goal-sum">Próxima meta: chegar aos <span data-draw="cell" data-source="metas" data-field="meta" data-where="indicador=corrida">—</span> km</p>
+          <ul class="rnf-tips">
+            <li>Corra no seu ritmo e caminhe um pouco quando precisar</li>
+            <li>Aumente aos poucos o tempo sem parar</li>
+            <li>Meça a distância no celular ou no relógio</li>
+          </ul>
+        </article>
+        
+        <article class="rnf-goalcard mint" id="meta-app">
+          <div class="rnf-kpi-head"><span class="rnf-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Registro</div>
+          <div class="rnf-goal-big"><b>Todo</b><span>treino marcado no app</span></div>
+          <p class="rnf-goal-sum">É assim que eu acompanho a sua evolução</p>
+          <ul class="rnf-tips">
+            <li>Toque em iniciar quando começar</li>
+            <li>Anote a carga de cada exercício</li>
+            <li>Finalize antes de fechar o app</li>
+          </ul>
+        </article>
+      </div>
+      <div class="rnf-card" id="semanas-ferias" data-embeddable>
+        <h3>Suas férias, semana a semana</h3>
+        <p class="rnf-cap">A semana atual está destacada</p>
+        <div class="rnf-weeks" data-draw="pp-weeks" data-source="semanas_ferias"></div>
+        <div class="rnf-j27-legend"><span><i class="dot t"></i>Treino</span><span><i class="dot c"></i>Corrida</span></div>
+      </div>
+      <div class="rnf-remind" id="lembrete-videos" data-embeddable>
+        <span class="rnf-remind-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>
+        <div>
+          <p class="eyebrow">Lembrete</p>
+          <p class="title">Me envie os vídeos das suas execuções e as suas fotos novas</p>
+          <p class="sub">Grave de lado e me mande no WhatsApp. É olhando de fora que eu acho as compensações que você não consegue ver. Com as fotos, eu comparo o seu fim de ano com a última vez.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JORNADA -->
+    <section class="rnf-tab" id="jornada" role="tabpanel" hidden>
+      <div class="rnf-tab-head"><h2>Sua jornada em 2026</h2><p>As três fases do RNF, o que veio depois e o objetivo de cada etapa</p></div>
+      <div class="rnf-board rnf-board2" id="fases">
+        <div><p class="rnf-col-head">Concluída</p><div class="rnf-col rnf-col3" data-draw="fase-col" data-st="Concluída" data-source="fases"></div></div>
+        <div><p class="rnf-col-head">Em andamento</p><div class="rnf-col" data-draw="fase-col" data-st="Em andamento" data-source="fases"></div></div>
+      </div>
+    </section>
+
+    
+
+    <!-- TREINO E HÁBITOS -->
+    <section class="rnf-tab" id="habitos" role="tabpanel" hidden>
+      <div class="rnf-tab-head"><h2>Seus treinos e hábitos</h2><p>O que você registrou no app e me contou nas nossas calls</p></div>
+      <div class="rnf-grid2">
+        <div class="rnf-card" id="forca" data-embeddable>
+          <h3>Sua força</h3>
+          <p class="rnf-cap">Cargas que você me contou em setembro</p>
+          <div class="rnf-rings">
+            <div class="rnf-ringcard rnf-metacard lilac"><h5>Elevação pélvica</h5><b data-draw="cell" data-source="metricas" data-field="valor" data-where="indicador=elevacao">—</b><p>kg, no máximo</p></div>
+            <div class="rnf-ringcard rnf-metacard blue"><h5>Levantamento terra</h5><b data-draw="cell" data-source="metricas" data-field="valor" data-where="indicador=terra">—</b><p>kg</p></div>
+          </div>
+          <p class="rnf-motiv">Prancha nos testes de janeiro: <b data-draw="cell" data-f="txt" data-source="metricas" data-field="valor" data-where="indicador=prancha">—</b>. Vamos repetir esse teste para comparar.</p>
+        </div>
+        <div class="rnf-card" id="corrida" data-embeddable>
+          <h3>Sua corrida</h3>
+          <p class="rnf-cap">O que você me contou em dezembro</p>
+          <div class="rnf-rings">
+            <div class="rnf-ringcard rnf-metacard mint"><h5>Sem parar</h5><b data-draw="cell" data-f="txt" data-source="metricas" data-field="valor" data-where="indicador=corrida">—</b><p>minutos</p></div>
+            <div class="rnf-ringcard rnf-metacard butter"><h5>Por corrida</h5><b data-draw="cell" data-f="txt" data-source="metricas" data-field="valor" data-where="indicador=corrida_km">—</b><p>km, na sua estimativa</p></div>
+          </div>
+          <p class="rnf-motiv">Você dizia que odiava correr porque não tinha fôlego. O fôlego veio, e a vontade veio junto.</p>
+        </div>
+        <div class="rnf-card" id="metas-atuais">
+          <h3>Suas metas de hábito</h3>
+          <p class="rnf-cap">Início e meta que combinamos em janeiro. Os valores de agora a gente atualiza na próxima chamada.</p>
+          <div class="rnf-plan" style="margin-top: 0" data-draw="metas-hab" data-source="metricas metas"></div>
+        </div>
+        <div class="rnf-keep" id="continue">
+            <h4>Continue com</h4>
+            <div class="rnf-keep-list">
+              <span>📵 Instagram e WhatsApp bloqueados durante o treino</span>
+              <span>🧘 Yoga presencial</span>
+              <span>🦶 Exercício do tornozelo em todo treino</span>
+              <span>🏃 Corrida no parque</span>
+            </div>
+          </div>
+      </div>
+      
+    </section>
+
+    
+
+    <!-- CHAMADAS -->
+    <section class="rnf-tab" id="chamadas" role="tabpanel" hidden>
+      <div class="rnf-tab-head"><h2>Nossas chamadas</h2><p>Os encontros que marcaram o seu ano e o próximo passo</p></div>
+      <div class="rnf-grid2" style="align-items: start">
+        <div id="chamadas-feitas">
+          <p class="rnf-col-head">Realizadas</p>
+          <div class="rnf-vline" data-draw="chamadas-line" data-st="Realizada" data-source="chamadas"></div>
+        </div>
+        <div id="chamadas-proximas" data-embeddable>
+          <p class="rnf-col-head">Próxima chamada</p>
+          <div class="rnf-vline" data-draw="chamadas-line" data-st="Prevista" data-source="chamadas"></div>
+          <p class="rnf-note" style="margin-top: 10px">O dia e o horário a gente combina no WhatsApp, quando você voltar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+window.R = (function () {
+  const loc = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['R$ ', '']});
+  const meses = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  const parse = d3.utcParse('%Y-%m-%d');
+  const ddmm = d3.utcFormat('%d/%m');
+  const num = (v) => (v === null || v === undefined || v === '') ? NaN : +String(v).replace(',', '.');
+  const fmt = (v) => { const n = num(v); if (isNaN(n)) return '—'; return Number.isInteger(n) ? loc.format(',d')(n) : loc.format(',.2~f')(n); };
+  const pal = {lilac: '#b39cf2', salmon: '#ff9a76', blue: '#8fb3f0', mint: '#8fd1a1', butter: '#f0c95e', ink: '#1c1b19'};
+  const status = (ids) => {
+    const s = ids.map((id) => dash.data(id).status);
+    if (s.some((x) => x === 'loading')) return 'loading';
+    if (s.some((x) => x === 'error' || x === 'missing')) return 'error';
+    if (s.every((x) => x === 'ok')) return 'ok';
+    return 'wait';
+  };
+  const guard = (host, ids) => {
+    const st = status(ids);
+    if (st === 'loading') return false;
+    host.classList.remove('dash-skeleton');
+    if (st !== 'ok') { const p = document.createElement('div'); p.className = 'rnf-err'; p.textContent = st === 'error' ? 'Não foi possível carregar.' : '—'; host.replaceChildren(p); return false; }
+    return true;
+  };
+  const text = (name, ids, fn) => dash.draw(name, (e) => {
+    const st = status(ids);
+    if (st !== 'ok') { e.textContent = '—'; if (st !== 'loading') e.classList.remove('dash-skeleton'); return; }
+    e.classList.remove('dash-skeleton');
+    e.textContent = fn(e);
+  });
+  const rows = (id) => dash.data(id).data || [];
+  const metric = (ind, data) => rows('metricas').find((r) => r.indicador === ind && (!data || r.data === data));
+  const meta = (ind) => rows('metas').find((r) => r.indicador === ind);
+  const toneOf = (t) => { t = String(t || ''); if (/^atenção$/i.test(t)) return 'salmon'; if (/atenção|ainda/i.test(t)) return 'butter'; if (/^moderado$/i.test(t)) return 'salmon'; if (/^leve$/i.test(t)) return 'butter'; if (/melhorou|concluída/i.test(t)) return 'mint'; if (/andamento/i.test(t)) return 'lilac'; return 'gray'; };
+  const el = (tag, cls, txt, attrs) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined && txt !== null) e.textContent = txt; if (attrs) Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
+  const tag = (txt, tone, attrs) => el('span', 'rnf-tag ' + (tone || toneOf(txt)), txt, attrs);
+  const NS = 'http://www.w3.org/2000/svg';
+  const calIcon = () => { const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('fill', 'none'); s.setAttribute('stroke', 'currentColor'); s.setAttribute('stroke-width', '2');
+    ['M3 10h18', 'M8 3v4', 'M16 3v4'].forEach((d) => { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); s.appendChild(p); });
+    const r = document.createElementNS(NS, 'rect'); r.setAttribute('x', '3'); r.setAttribute('y', '5'); r.setAttribute('width', '18'); r.setAttribute('height', '16'); r.setAttribute('rx', '2'); s.appendChild(r); return s; };
+  const datePill = (txt) => { const d = el('span', 'rnf-date'); d.appendChild(calIcon()); d.appendChild(el('span', null, txt)); return d; };
+  const enc = (v) => String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+  const tip = (host) => {
+    const d = el('div', 'rnf-tip'); d.hidden = true; host.appendChild(d);
+    return {
+      show(x, y, title, sub) {
+        d.replaceChildren(el('b', null, title)); if (sub) d.appendChild(el('span', null, sub));
+        d.hidden = false;
+        const w = host.clientWidth, dw = d.offsetWidth;
+        d.style.left = Math.max(0, Math.min(w - dw, x - dw / 2)) + 'px';
+        d.style.top = Math.max(0, y - d.offsetHeight - 10) + 'px';
+      },
+      hide() { d.hidden = true; }
+    };
+  };
+  const monthTick = (d) => meses[d.getUTCMonth()] + (d.getUTCMonth() === 0 ? ' ' + String(d.getUTCFullYear()).slice(2) : '');
+  const faseTone = (n) => ['lilac', 'salmon', 'blue'][(n - 1) % 3];
+  return {faseTone, loc, meses, parse, ddmm, num, fmt, pal, status, guard, text, rows, metric, meta, toneOf, el, tag, datePill, enc, tip, monthTick, NS};
+})();
+</script>
+
+<script>
+// Abas
+(function () {
+  const show = (id, setLink) => {
+    const tabs = document.querySelectorAll('.rnf-tab');
+    let found = false;
+    tabs.forEach((s) => { if (s.id === id) found = true; });
+    if (!found) return false;
+    tabs.forEach((s) => { s.hidden = s.id !== id; });
+    document.querySelectorAll('.rnf-nav [data-tab]').forEach((b) => {
+      const on = b.dataset.tab === id;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (setLink) dash.setLink(id);
+    if (setLink && window.innerWidth <= 780) { const m = document.querySelector('.rnf-main'); if (m) m.scrollIntoView({block: 'start', behavior: 'smooth'}); }
+    return true;
+  };
+  document.querySelectorAll('.rnf-nav [data-tab]').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab, true)));
+  const h = (location.hash || '').replace('#', '');
+  if (h) show(h, false);
+  let before = null;
+  window.addEventListener('beforeprint', () => {
+    if (before) return;
+    before = [...document.querySelectorAll('.rnf-tab')].map((s) => [s, s.hidden]);
+    before.forEach(([s]) => { s.hidden = false; });
+    document.querySelectorAll('.rnf-pose').forEach((p) => { p.hidden = false; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (!before) return;
+    before.forEach(([s, hid]) => { s.hidden = hid; });
+    before = null;
+    const cur = document.querySelector('.rnf-bar [data-pose].on');
+    document.querySelectorAll('.rnf-pose').forEach((p) => { p.hidden = !cur || p.dataset.posePanel !== cur.dataset.pose; });
+  });
+})();
+</script>
+
+<script>
+dash.calc('totais', {
+  title: 'Totais do ano',
+  description: 'Fases do RNF concluídas e soma dos dias com treino registrado no app em 2026.',
+  inputs: ['fases', 'treinos'],
+  fn: (fases, treinos) => [{
+    fases_concluidas: fases.filter((r) => r.status === 'Concluída').length,
+    treinos_registrados: d3.sum(treinos, (r) => +r.treinos_registrados)
+  }]
+});
+
+dash.calc('semanas_ferias', {
+  title: 'Semanas das férias',
+  description: 'Semanas do plano de férias, com os treinos e as corridas combinados; a semana atual é a que contém a data de hoje.',
+  inputs: ['prescricao'],
+  fn: (prescricao) => {
+    const parse = d3.utcParse('%Y-%m-%d'), iso = d3.utcFormat('%Y-%m-%d');
+    const p = prescricao.find((r) => r.bloco === 'Férias');
+    if (!p) return [];
+    const fim = parse(p.data_fim), agora = new Date();
+    const hoje = iso(new Date(agora.getTime() - agora.getTimezoneOffset() * 60000));
+    const out = [];
+    for (let a = d3.utcMonday.floor(parse(p.data_inicio)), n = 1; a <= fim; a = d3.utcDay.offset(a, 7)) {
+      const ini = iso(a) < p.data_inicio ? p.data_inicio : iso(a), f = iso(d3.utcDay.offset(a, 6));
+      if (d3.utcDay.count(parse(ini), parse(f)) < 3) continue;
+      out.push({semana: n++, inicio: ini, fim: f, treinos: +p.treinos_semana, corridas: +p.corridas_semana, atual: hoje >= ini && hoje <= f ? 'sim' : 'não'});
+    }
+    return out;
+  }
+});
+
+const aamm = (v) => { const d = R.parse(v); return R.ddmm(d) + '/' + d.getUTCFullYear(); };
+R.text('tot', ['totais'], (e) => R.fmt((R.rows('totais')[0] || {})[e.dataset.field]));
+
+// Um valor de uma linha: a linha vem de data-where e a coluna de data-field
+dash.draw('cell', (e) => {
+  const id = e.dataset.source, st = R.status([id]);
+  if (st !== 'ok') { e.textContent = '—'; return; }
+  const [k, v] = e.dataset.where.split('=');
+  const r = R.rows(id).find((x) => String(x[k]) === v), x = r ? r[e.dataset.field] : null, f = e.dataset.f;
+  e.textContent = !x ? '—' : f === 'txt' ? x : f === 'ddmm' ? R.ddmm(R.parse(x)) : f === 'ddmmaa' ? aamm(x) : R.fmt(x);
+});
+const nomeFase = (r) => (+r.fase <= 3 ? 'Fase ' + r.fase + ' · ' : '') + r.nome;
+const tomFase = (r) => +r.fase === 4 ? 'mint' : R.faseTone(+r.fase);
+
+dash.draw('side-fases', (host) => {
+  if (!R.guard(host, ['fases'])) return;
+  host.replaceChildren(...R.rows('fases').map((r) => {
+    const it = R.el('div', 'rnf-phase-item'), dot = R.el('span', 'rnf-dot');
+    dot.style.background = R.pal[tomFase(r)];
+    it.append(dot, R.el('span', null, r.nome), R.el('small', null, r.status, {'data-source': 'fases', 'data-field': 'status', 'data-where': 'fase=' + r.fase}));
+    return it;
+  }));
+});
+
+dash.draw('fase-col', (host) => {
+  if (!R.guard(host, ['fases'])) return;
+  host.replaceChildren(...R.rows('fases').filter((r) => r.status === host.dataset.st).map((r) => {
+    const w = 'fase=' + r.fase, c = R.el('article', 'rnf-item'), tags = R.el('div', 'rnf-tags'), foot = R.el('div', 'rnf-foot');
+    tags.append(R.tag(+r.fase <= 3 ? 'Fase ' + r.fase : 'Depois do RNF', tomFase(r)));
+    foot.append(R.datePill(r.data_fim ? R.ddmm(R.parse(r.data_inicio)) + ' a ' + R.ddmm(R.parse(r.data_fim)) : 'Desde ' + R.ddmm(R.parse(r.data_inicio))));
+    c.append(tags, R.el('h5', null, r.nome, {'data-source': 'fases', 'data-field': 'nome', 'data-where': w}),
+      R.el('p', null, r.objetivo, {'data-source': 'fases', 'data-field': 'objetivo', 'data-where': w}), foot);
+    return c;
+  }));
+});
+
+dash.draw('bol', (host) => {
+  if (!R.guard(host, ['boletim'])) return;
+  const t = host.dataset.t;
+  host.replaceChildren(...R.rows('boletim').filter((r) => r.tipo === t).sort((a, b) => +a.ordem - +b.ordem).map((r, i) => {
+    const w = 'tipo=' + R.enc(r.tipo) + '&ordem=' + r.ordem, at = (f) => ({'data-source': 'boletim', 'data-field': f, 'data-where': w});
+    const it = R.el('div', 'rnf-bol-item'), body = R.el('div');
+    body.append(R.el('small', null, r.area, at('area')), R.el('b', null, r.titulo, at('titulo')), R.el('span', null, r.detalhe, at('detalhe')));
+    it.append(R.el('span', 'rnf-bol-mark ' + (t === 'conquista' ? 'ok' : 'next'), t === 'conquista' ? '✓' : String(i + 1)), body);
+    return it;
+  }));
+});
+
+dash.draw('metas-hab', (host) => {
+  if (!R.guard(host, ['metricas', 'metas'])) return;
+  host.replaceChildren(...[['agua', 'Água', 'L por dia', 'blue'], ['passos', 'Passos', 'por dia', 'mint']].map(([k, nome, un, tom]) => {
+    const a = R.metric(k), m = R.meta(k), row = R.el('div', 'rnf-plan-row'), n = R.el('span', 'n');
+    if (!a || !m) return row;
+    n.append(R.el('b', null, R.fmt(m.meta), {'data-source': 'metas', 'data-field': 'meta', 'data-where': 'indicador=' + k}), R.el('span', null, ' ' + un));
+    const ini = R.el('span'); ini.append(R.el('span', null, 'Início '), R.el('span', null, R.fmt(a.valor), {'data-source': 'metricas', 'data-field': 'valor', 'data-where': 'indicador=' + k}), R.el('span', null, ' → meta'));
+    row.append(R.tag(nome, tom), ini, n);
+    return row;
+  }));
+});
+
+dash.draw('pp-weeks', (host) => {
+  if (!R.guard(host, ['semanas_ferias'])) return;
+  host.replaceChildren(...R.rows('semanas_ferias').map((r) => {
+    const w = 'semana=' + r.semana, c = R.el('div', 'rnf-week' + (r.atual === 'sim' ? ' now' : '')), t = R.el('b');
+    t.append(R.el('span', null, 'Semana '), R.el('span', null, r.semana, {'data-source': 'semanas_ferias', 'data-field': 'semana', 'data-where': w}));
+    const dots = R.el('div', 'dots', null, {role: 'img', 'aria-label': r.treinos + ' treinos e ' + r.corridas + ' corridas'});
+    for (let i = 0; i < r.treinos; i++) dots.append(R.el('span'));
+    for (let i = 0; i < r.corridas; i++) dots.append(R.el('span', 'c'));
+    c.append(t, R.el('small', null, R.ddmm(R.parse(r.inicio)) + ' a ' + R.ddmm(R.parse(r.fim))), dots);
+    return c;
+  }));
+});
+
+dash.draw('chamadas-line', (host) => {
+  if (!R.guard(host, ['chamadas'])) return;
+  const tone = (t) => t === 'Primeiro contato' ? 'butter' : t.startsWith('Reavaliação') ? 'mint' : t.startsWith('Onboarding') ? 'lilac' : 'blue';
+  host.replaceChildren(...R.rows('chamadas').filter((r) => r.status === host.dataset.st).map((r) => {
+    const w = 'data=' + r.data, plan = r.status === 'Prevista', d = R.parse(r.data);
+    const c = R.el('article', 'rnf-call' + (plan ? ' plan' : '')), mid = R.el('div'), tg = R.el('div', 'rnf-tags');
+    c.style.setProperty('--dotc', 'var(--' + tone(r.tipo) + ')');
+    const dd = R.el('div', 'd', plan ? 'Jan' : d3.utcFormat('%d')(d));
+    dd.appendChild(R.el('small', null, plan ? String(d.getUTCFullYear()) : R.meses[d.getUTCMonth()] + ' ' + d.getUTCFullYear()));
+    tg.style.marginBottom = '0';
+    tg.append(R.tag(r.tipo, tone(r.tipo), {'data-source': 'chamadas', 'data-field': 'tipo', 'data-where': w}));
+    if (plan) tg.append(R.tag('Data a combinar', 'butter'));
+    mid.append(tg);
+    if (r.pauta) {
+      const pt = R.el('div', 'rnf-pauta', null, {'data-source': 'chamadas', 'data-field': 'pauta', 'data-where': w});
+      String(r.pauta).split(' · ').forEach((x) => pt.append(R.el('span', null, x)));
+      mid.append(pt);
+    }
+    c.append(dd, mid);
+    return c;
+  }));
+});
+
+// Seu 2026: treinos por mês, fases e chamadas no mesmo eixo de tempo
+dash.draw('chart-ano', (host) => {
+  if (!R.guard(host, ['treinos', 'fases', 'chamadas'])) return;
+  host.replaceChildren();
+  const ano = 2026, ini = new Date(Date.UTC(ano, 0, 1)), fim = new Date(Date.UTC(ano + 1, 0, 1));
+  const meses = R.rows('treinos').map((r) => ({m: +r.ordem - 1, p: r.periodo, v: +r.treinos_registrados, nota: r.nota, a: new Date(Date.UTC(ano, +r.ordem - 1, 1)), b: new Date(Date.UTC(ano, +r.ordem, 1))}));
+  const fases = R.rows('fases').map((r) => ({...r, a: R.parse(r.data_inicio), b: r.data_fim ? d3.utcDay.offset(R.parse(r.data_fim), 1) : fim}));
+  const calls = R.rows('chamadas').filter((r) => r.status === 'Realizada').map((r) => ({...r, d: R.parse(r.data)}));
+  const w = Math.max(280, host.clientWidth), h = 290, m = {l: 4, r: 4, t: 66, b: 26}, peq = w < 560;
+  const x = d3.scaleUtc().domain([ini, fim]).range([m.l, w - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(meses, (d) => d.v) * 1.12 || 1]).range([h - m.b, m.t]);
+  const svg = d3.select(host).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('height', h).attr('role', 'img')
+    .attr('aria-label', 'Dias com treino no app por mês: ' + meses.map((d) => d.p + ' ' + d.v).join(', '));
+  const t = R.tip(host);
+  fases.forEach((f) => {
+    const a = x(f.a) + 1, bw = x(f.b) - x(f.a) - 2, tom = R.pal[tomFase(f)];
+    svg.append('rect').attr('x', a).attr('y', 24).attr('width', bw).attr('height', h - m.b - 24).attr('rx', 12).style('fill', tom).style('opacity', .14);
+    svg.append('rect').attr('x', a).attr('y', 24).attr('width', bw).attr('height', 26).attr('rx', 10).style('fill', tom).style('opacity', .75);
+    svg.append('text').attr('x', a + bw / 2).attr('y', 41).attr('text-anchor', 'middle').text(peq ? (+f.fase <= 3 ? 'Fase ' + f.fase : 'Athletic Lab') : bw > 135 ? nomeFase(f) : f.nome).style('fill', R.pal.ink).style('font-weight', 600).style('font-size', peq ? '10.5px' : '11.5px');
+  });
+  calls.forEach((c) => {
+    const cx = x(c.d);
+    svg.append('rect').attr('x', cx - 4.5).attr('y', 7.5).attr('width', 9).attr('height', 9).attr('transform', `rotate(45 ${cx} 12)`).style('fill', R.pal.ink);
+  });
+  svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'rgba(28,27,25,.18)');
+  const larg = Math.min(44, (w - m.l - m.r) / 12 * .62);
+  const bars = meses.map((d) => {
+    const cx = (x(d.a) + x(d.b)) / 2, top = y(d.v), k = Math.min(5, y(0) - top), l = cx - larg / 2, r = cx + larg / 2;
+    const p = svg.append('path').attr('d', d.v ? `M${l},${y(0)}V${top + k}Q${l},${top} ${l + k},${top}H${r - k}Q${r},${top} ${r},${top + k}V${y(0)}Z` : '').style('fill', R.pal.lilac);
+    svg.append('text').attr('x', cx).attr('y', top - 6).attr('text-anchor', 'middle').text(d.v).style('fill', R.pal.ink).style('font-weight', 600).style('font-size', '12.5px');
+    svg.append('text').attr('x', cx).attr('y', h - 8).attr('text-anchor', 'middle').text(d.p);
+    return p;
+  });
+  meses.forEach((d, i) => {
+    svg.append('rect').attr('x', x(d.a)).attr('y', 0).attr('width', x(d.b) - x(d.a)).attr('height', h).style('fill', 'transparent')
+      .on('pointerenter pointermove pointerdown', () => {
+        bars.forEach((b, j) => b.style('opacity', j === i ? 1 : .55));
+        const cs = calls.filter((c) => c.d >= d.a && c.d < d.b).map((c) => R.ddmm(c.d) + ' ' + c.tipo);
+        t.show((x(d.a) + x(d.b)) / 2, Math.max(y(d.v), 110), d.p + ' · ' + d.v + (d.v === 1 ? ' treino' : ' treinos'), cs.length ? 'Chamada: ' + cs.join(', ') : d.nota);
+      })
+      .on('pointerleave', () => { bars.forEach((b) => b.style('opacity', 1)); t.hide(); });
+  });
+});
+</script>
+
+</div>
+</body>
+</html>
